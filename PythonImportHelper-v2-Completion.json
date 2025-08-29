@@ -1,0 +1,198 @@
+[
+    {
+        "label": "pprint",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "pprint",
+        "description": "pprint",
+        "detail": "pprint",
+        "documentation": {}
+    },
+    {
+        "label": "*",
+        "importPath": "math",
+        "description": "math",
+        "isExtraImport": true,
+        "detail": "math",
+        "documentation": {}
+    },
+    {
+        "label": "*",
+        "importPath": "math",
+        "description": "math",
+        "isExtraImport": true,
+        "detail": "math",
+        "documentation": {}
+    },
+    {
+        "label": "matplotlib",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "matplotlib",
+        "description": "matplotlib",
+        "detail": "matplotlib",
+        "documentation": {}
+    },
+    {
+        "label": "matplotlib.pyplot",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "matplotlib.pyplot",
+        "description": "matplotlib.pyplot",
+        "detail": "matplotlib.pyplot",
+        "documentation": {}
+    },
+    {
+        "label": "LEACH_create_basics",
+        "importPath": "src",
+        "description": "src",
+        "isExtraImport": true,
+        "detail": "src",
+        "documentation": {}
+    },
+    {
+        "label": "LEACH_select_ch",
+        "importPath": "src",
+        "description": "src",
+        "isExtraImport": true,
+        "detail": "src",
+        "documentation": {}
+    },
+    {
+        "label": "findReceiver",
+        "importPath": "src",
+        "description": "src",
+        "isExtraImport": true,
+        "detail": "src",
+        "documentation": {}
+    },
+    {
+        "label": "find_sender",
+        "importPath": "src",
+        "description": "src",
+        "isExtraImport": true,
+        "detail": "src",
+        "documentation": {}
+    },
+    {
+        "label": "join_to_nearest_ch",
+        "importPath": "src",
+        "description": "src",
+        "isExtraImport": true,
+        "detail": "src",
+        "documentation": {}
+    },
+    {
+        "label": "reset_sensors",
+        "importPath": "src",
+        "description": "src",
+        "isExtraImport": true,
+        "detail": "src",
+        "documentation": {}
+    },
+    {
+        "label": "send_receive_packets",
+        "importPath": "src",
+        "description": "src",
+        "isExtraImport": true,
+        "detail": "src",
+        "documentation": {}
+    },
+    {
+        "label": "LEACH_plotter",
+        "importPath": "src",
+        "description": "src",
+        "isExtraImport": true,
+        "detail": "src",
+        "documentation": {}
+    },
+    {
+        "label": "random",
+        "kind": 6,
+        "isExtraImport": true,
+        "importPath": "random",
+        "description": "random",
+        "detail": "random",
+        "documentation": {}
+    },
+    {
+        "label": "*",
+        "importPath": "src.LEACH_create_basics",
+        "description": "src.LEACH_create_basics",
+        "isExtraImport": true,
+        "detail": "src.LEACH_create_basics",
+        "documentation": {}
+    },
+    {
+        "label": "LEACHSimulation",
+        "kind": 6,
+        "importPath": "Algorithm.leach",
+        "description": "Algorithm.leach",
+        "peekOfCode": "class LEACHSimulation:\n    def __init__(self, n=200):\n        self.n = n  # Number of Nodes in the field\n        # ########################################################\n        # ############# For set_init_param_for_nodes #############\n        # ########################################################\n        self.dead_num = 0  # Number of dead nodes\n        self.no_of_ch = 0  # counter for CHs\n        self.flag_first_dead = 0  # flag_first_dead\n        self.initEnergy = 0  # Initial Energy",
+        "detail": "Algorithm.leach",
+        "documentation": {}
+    },
+    {
+        "label": "var_pp",
+        "kind": 2,
+        "importPath": "Algorithm.leach",
+        "description": "Algorithm.leach",
+        "peekOfCode": "def var_pp(stuff):\n    pass\n    # Todo: UNCOMMENT\n    # prettty_prrint = pprint.PrettyPrinter(indent=1)\n    # for x in stuff:\n    #     prettty_prrint.pprint(vars(x))\ndef pp(stuff):\n    print(stuff)\n    # Todo: UNCOMMENT\n    # prettty_prrint = pprint.PrettyPrinter(indent=4)",
+        "detail": "Algorithm.leach",
+        "documentation": {}
+    },
+    {
+        "label": "pp",
+        "kind": 2,
+        "importPath": "Algorithm.leach",
+        "description": "Algorithm.leach",
+        "peekOfCode": "def pp(stuff):\n    print(stuff)\n    # Todo: UNCOMMENT\n    # prettty_prrint = pprint.PrettyPrinter(indent=4)\n    # prettty_prrint.pprint(stuff)\n# #################################################\ndef zeros(row, column):\n    re_list = []\n    for x in range(row):\n        temp_list = [0 for _ in range(column)]",
+        "detail": "Algorithm.leach",
+        "documentation": {}
+    },
+    {
+        "label": "zeros",
+        "kind": 2,
+        "importPath": "Algorithm.leach",
+        "description": "Algorithm.leach",
+        "peekOfCode": "def zeros(row, column):\n    re_list = []\n    for x in range(row):\n        temp_list = [0 for _ in range(column)]\n        if row == 1:\n            re_list.extend(temp_list)\n        else:\n            re_list.append(temp_list)\n    return re_list\nclass LEACHSimulation:",
+        "detail": "Algorithm.leach",
+        "documentation": {}
+    },
+    {
+        "label": "Model",
+        "kind": 6,
+        "importPath": "Algorithm.leach_create",
+        "description": "Algorithm.leach_create",
+        "peekOfCode": "class Model:\n    def __init__(self, n):\n        self.n = n\n        # coordinates of field\n        self.x = 1000\n        self.y = 1000\n        # Sink Motion pattern\n        self.sink_x = self.x * 0.5\n        self.sink_y = self.y * 0.5\n        self.sinkE = 100  # Energy of sink",
+        "detail": "Algorithm.leach_create",
+        "documentation": {}
+    },
+    {
+        "label": "Sensor",
+        "kind": 6,
+        "importPath": "Algorithm.leach_create",
+        "description": "Algorithm.leach_create",
+        "peekOfCode": "class Sensor:\n    def __init__(self):\n        self.xd = 0\n        self.yd = 0\n        self.G = 0\n        self.df = 0\n        self.type = 'N'\n        self.E: float = 0\n        self.id = 0\n        self.dis2sink: float = 0",
+        "detail": "Algorithm.leach_create",
+        "documentation": {}
+    },
+    {
+        "label": "create_sensors",
+        "kind": 2,
+        "importPath": "Algorithm.leach_create",
+        "description": "Algorithm.leach_create",
+        "peekOfCode": "def create_sensors(my_model: Model):\n    n = my_model.n\n    # Configuration sensors\n    # created extra one slot for sink\n    sensors = [Sensor() for _ in range(n + 1)]\n    # for sink\n    \"\"\" \n    first n - 1 slots in sensors are for normal sensors. (0 to n-1) \n    nth slot is for sink\n    so for n=10, 0-9 are 10 normal sensors and 10th slot is for sink ",
+        "detail": "Algorithm.leach_create",
+        "documentation": {}
+    },
+    {
+        "label": "start",
+        "kind": 2,
+        "importPath": "Algorithm.leach_plotter",
+        "description": "Algorithm.leach_plotter",
+        "peekOfCode": "def start(Sensors: [Sensor], myModel: Model, round_number):\n    print('########################################')\n    print('############# plot Sensors #############')\n    print('########################################')\n    print()\n    n = myModel.n\n    fig, axis = plt.subplots()\n    axis.set_xlim(left=0, right=myModel.x)\n    axis.set_ylim(bottom=0, top=myModel.y)\n    # numRx = myModel.numRx",
+        "detail": "Algorithm.leach_plotter",
+        "documentation": {}
+    }
+]
